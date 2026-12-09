@@ -16,8 +16,8 @@ summary{min-height:2.75rem;padding:.65rem 0;cursor:pointer;font-weight:650;color
 @media(min-width:42rem){main{padding-top:1.6rem}.nav-grid,.share-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main>
-<header class="hero" id="hero"><p class="eyebrow">Post-lesson practice · Listening &amp; Reading</p><h1>TOEIC 700 mini-check</h1><p class="hero-meta">15 original questions · about 12 minutes</p><p class="hero-note">This is unofficial practice, not an official TOEIC score or a prediction of your score.</p></header>
-<section class="section card" id="intro" aria-labelledby="instructions"><h2 id="instructions">Before you start</h2><p>Use headphones if you can. Try each clip once before answering. Transcripts are available if you need them. The timer is a guide; you can finish after 12 minutes.</p><p>No account needed. The page does not upload your answers or collect contact details.</p><button class="primary" id="start">Start mini-check</button></section>
+<header class="hero" id="hero"><p class="eyebrow">Post-lesson practice · Listening &amp; Reading</p><h1>TOEIC 700 mini-check</h1><p class="hero-meta">15 original questions · about 12 minutes</p><p class="hero-note">This is unofficial practice, not an official TOEIC score.</p></header>
+<section class="section card" id="intro" aria-labelledby="instructions"><h2 id="instructions">Before you start</h2><p>Use headphones if you can. Try each clip once before answering.</p><p>No account needed. The page does not upload your answers or collect contact details.</p><button class="primary" id="start">Start mini-check</button></section>
 <div id="attempt" hidden>
 <div class="toolbar">
 <span id="progress">0 / 15 answered</span><span id="timer">0:00 elapsed</span>
@@ -32,8 +32,8 @@ summary{min-height:2.75rem;padding:.65rem 0;cursor:pointer;font-weight:650;color
 </form>
 </div>
 <section class="section card" id="result" tabindex="-1" aria-labelledby="result-title" hidden><h2 id="result-title">Your results</h2><p id="scores"></p><p id="next"></p><details><summary>Review answers and explanations</summary><ol id="review" class="answers"></ol></details>
-<div class="section"><h3>Optional writing for your teacher</h3><p>A client received the wrong item. Write three or four sentences: apologise, say when the correct item will arrive, and ask when a courier can collect the wrong item. Use invented details only.</p><label for="writing">Your reply (optional)</label><textarea id="writing" rows="4" maxlength="1800"></textarea></div>
-<div class="section"><h3>Share privately with your teacher</h3><p>Copy or download your summary and send it through the channel your teacher gave you. The page does not send it for you. If you add writing above, it will be included.</p><label for="report">Preview of what you’ll share</label><textarea id="report" rows="8" readonly></textarea><div class="share-actions"><button type="button" id="copy">Copy results</button><button type="button" id="download">Download results</button></div><p id="share-note" aria-live="polite"></p></div>
+<div class="section"><h3>Optional writing for your teacher</h3><p>A client received the wrong item. Write three or four sentences: apologise, say when the correct item will arrive, and ask when a courier can collect the wrong item.</p><label for="writing">Your reply (optional)</label><textarea id="writing" rows="4" maxlength="1800"></textarea></div>
+<div class="section"><h3>Share privately with your teacher</h3><p>Copy or download your summary and send it to me via email. I will look at it and we can review it next lesson. If you add writing above, it will be included.</p><label for="report">Preview of what you’ll share</label><textarea id="report" rows="8" readonly></textarea><div class="share-actions"><button type="button" id="copy">Copy results</button><button type="button" id="download">Download results</button></div><p id="share-note" aria-live="polite"></p></div>
 <button type="button" id="restart">Try again</button></section>
 <footer>Independent practice material. Not affiliated with or endorsed by ETS. Questions, passages and audio scripts are original; listening clips use AI narration.</footer>
 </main>
@@ -110,7 +110,6 @@ $('back').onclick=()=>{if(pageIndex>0)showPage(pageIndex-1)};
 $('forward').onclick=()=>{if(pageIndex<pages.length-1)showPage(pageIndex+1)};
 function updateProgress(){const count=form.querySelectorAll('input:checked').length;$('progress').textContent=count+' / 15 answered';$('completion').value=count;}
 form.onchange=()=>{updateProgress();$('grade-note').textContent='';skipped=false};
-const noteByPart={2:'indirect answers',3:'details and next actions in conversations',4:'changes and instructions in announcements',5:'word forms and workplace vocabulary',6:'how sentences connect',7:'finding details across messages'};
 function summary(){
  if(!last)return;
  const s=last;
@@ -129,9 +128,8 @@ form.onsubmit=e=>{
   if(correct){p[0]++;s[i<7?'l':'r']++}else{s.missed.push(i+1)}
   const item=make('li');item.append(make('strong',correct?'Correct':'Review',correct?'ok':'bad'),document.createTextNode(' · '+(x.s||x.t)+' — '+(value===null?'No answer.':'Your answer: '+letter(Number(value))+'.')+' Correct: '+letter(x.c)+'. '+x.a[x.c]+' '+x.e));seen.append(item);
  });
- const priorities=Object.keys(s.parts).filter(p=>s.parts[p][0]<s.parts[p][1]).sort((a,b)=>s.parts[a][0]/s.parts[a][1]-s.parts[b][0]/s.parts[b][1]).slice(0,2).map(p=>noteByPart[p]);
  last=s;$('scores').textContent=(s.l+s.r)+'/15 correct · Listening '+s.l+'/7 · Reading '+s.r+'/8 · '+time(s.seconds)+(s.assisted?' · Transcript support used':'');
- $('next').textContent=priorities.length?'Review first: '+priorities.join('; ')+'.':'Good work. Try a longer timed set next.';
+ $('next').textContent=s.missed.length?'':'Good work. Try a longer timed set next.';
  $('attempt').hidden=true;$('result').hidden=false;summary();window.scrollTo(0,0);$('result').focus({preventScroll:true});
 };
 $('writing').oninput=summary;
