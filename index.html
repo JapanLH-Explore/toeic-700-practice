@@ -3,18 +3,37 @@
 <meta name="description" content="A short, unofficial listening and reading practice check.">
 <title>TOEIC 700 · Mini-check</title>
 <style>
-:root{font:17px/1.55 system-ui,sans-serif;color:#173039;background:#eef4f2;--ink:#16363b;--accent:#006450}*{box-sizing:border-box}body{margin:0}main{max-width:780px;margin:auto;padding:28px 16px 68px}h1,h2,h3,p{margin-block:0 .65em}h1{font-size:clamp(2rem,7vw,3.3rem);line-height:1.05}h2{font-size:1.5rem}header{background:var(--ink);color:#fff;border-radius:22px;padding:clamp(22px,5vw,42px)}.eyebrow{font-size:.78rem;letter-spacing:.13em;font-weight:bold;text-transform:uppercase;color:#aff5d8}.card,fieldset{background:#fff;border:1px solid #b9d2cd;border-radius:14px;padding:16px;margin:0 0 13px;min-width:0}.section{margin-top:27px}legend{font-weight:650;padding:0 5px;max-width:100%}button,a.download{display:inline-block;font:inherit;font-weight:600;padding:9px 13px;min-height:44px;border:1px solid var(--accent);border-radius:9px;cursor:pointer;background:white;color:var(--accent);margin:2px 5px 2px 0;text-decoration:none}button.primary{background:var(--accent);color:white}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f79a40;outline-offset:3px}label.choice{display:flex;align-items:baseline;gap:9px;padding:7px 9px;margin:3px 0;border:1px solid #d7e5e0;border-radius:8px;cursor:pointer}label.choice:has(:checked){background:#d8f3e9;border-color:var(--accent)}.tag{white-space:nowrap;font-size:.8rem;color:#4d625f}.toolbar{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;position:sticky;z-index:2;top:0;background:#eef4f2;padding:10px 3px;border-bottom:1px solid #b9d2cd;font-variant-numeric:tabular-nums}pre{font:inherit;white-space:pre-wrap;margin:0}.muted{color:#405a57}.ok{color:#006450}.bad{color:#8c3024}.hidden{display:none!important}[hidden]{display:none!important}textarea{width:100%;border:1px solid #789c94;border-radius:8px;padding:8px;font:inherit;margin:5px 0}audio{width:100%;max-width:340px;display:block;margin:7px 0}summary{cursor:pointer}.answers{padding-left:23px}.answers li{margin-bottom:11px}.warn{font-weight:bold;color:#8c3024}footer{margin-top:25px;color:#4e6763;font-size:.85rem}
+:root{color-scheme:light;--ink:#172e33;--muted:#455c60;--accent:#00634f;--line:#c4d8d4;--wash:#edf5f2;--paper:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:100%;line-height:1.5;background:var(--wash);color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:5rem}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}main{width:100%;max-width:43rem;margin:0 auto;padding:1rem clamp(.75rem,4vw,1.5rem) max(2rem,env(safe-area-inset-bottom));}
+h1,h2,h3,p{margin:0 0 .65em}h1,h2,h3{line-height:1.18;overflow-wrap:anywhere}h1{font-size:clamp(1.95rem,8vw,3rem);letter-spacing:-.035em}h2{font-size:clamp(1.3rem,6vw,1.7rem);letter-spacing:-.02em}h3{font-size:1.05rem}.hero{background:#16363b;color:white;border-radius:1rem;padding:clamp(1rem,5vw,2rem);}.hero p:last-child{margin:0}.eyebrow,.tag{font-size:.75rem;font-weight:750;letter-spacing:.07em;text-transform:uppercase}.eyebrow{color:#bcf9e0}.hero-meta{font-weight:650}.hero-note{color:#d9eae5;font-size:.9rem}.card{background:var(--paper);border:1px solid var(--line);border-radius:.9rem;padding:clamp(.85rem,4vw,1.25rem);min-width:0}.section{margin-top:1rem}.tag{color:#39605d;display:block;margin-bottom:.4rem}.muted{color:var(--muted)}.compact{font-size:.85rem}.panel-head{margin:1.2rem 0 .8rem}.panel-head h2{margin-bottom:.2em}
+button{appearance:none;font:inherit;line-height:1.2;font-weight:700;min-block-size:3rem;border:1px solid #54867b;border-radius:.7rem;background:#fff;color:var(--accent);padding:.65rem .75rem;cursor:pointer;white-space:normal;overflow-wrap:anywhere}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #b84e0b;outline-offset:2px}button:disabled{opacity:.55;cursor:default}#start{width:100%;margin-top:.35rem}
+.toolbar{position:sticky;top:0;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.28rem .65rem;align-items:center;background:var(--wash);padding:.55rem 0 .6rem;border-bottom:1px solid var(--line);font-size:.82rem;font-weight:640;font-variant-numeric:tabular-nums}.toolbar progress{grid-column:1/-1;width:100%;height:.38rem;border:0;accent-color:var(--accent)}.toolbar #timer{text-align:right}.timer-target{grid-column:1/-1;color:#59522b}
+.step{min-width:0}.question{margin:.75rem 0 0}.question-list{display:grid;gap:.5rem;min-width:0}.question-title{font-size:1.05rem;line-height:1.35;margin-bottom:.7rem}.choice{display:grid;grid-template-columns:1.25rem 1fr;align-items:center;gap:.65rem;min-height:3.1rem;padding:.55rem .7rem;border:1px solid var(--line);border-radius:.6rem;cursor:pointer;overflow-wrap:anywhere}.choice:has(:checked){background:#def3ec;border-color:#00725b}.choice input{width:1.15rem;height:1.15rem;margin:0;accent-color:var(--accent)}.choice strong{margin-right:.32rem}.choice span{min-width:0}
+.media-card{background:#f8fcfa}.media-card h3{margin-bottom:.5rem}.media-card details,.question details{margin-top:.55rem}audio{display:block;width:100%;max-width:100%;min-width:0;height:3.15rem;margin:.2rem 0}.passage{font:inherit;font-size:.95rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}.nav-grid,.share-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:.55rem;margin-top:1rem}.nav-grid button,.share-actions button{width:100%}
+summary{min-height:2.75rem;padding:.65rem 0;cursor:pointer;font-weight:650;color:var(--accent)}.answers{padding-left:1.2rem;margin-top:.35rem}.answers li{margin:.5rem 0}.ok{color:#00634f}.bad{color:#8c3024}textarea{display:block;width:100%;max-width:100%;font:inherit;font-size:1rem;color:var(--ink);resize:vertical;border:1px solid #789c94;border-radius:.6rem;padding:.65rem;margin:.4rem 0 .65rem}#grade-note,#share-note{font-size:.9rem;color:var(--muted);margin:.55rem 0}#grade-note:empty,#share-note:empty{display:none}#result{outline:none}#scores{font-weight:750}footer{margin-top:1.4rem;color:var(--muted);font-size:.77rem}
+@media(min-width:42rem){main{padding-top:1.6rem}.nav-grid,.share-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main>
-<header><p class="eyebrow">Post-lesson practice · Listening &amp; Reading</p><h1>TOEIC 700 mini-check</h1><p>15 original questions · about 12 minutes</p><p>This is unofficial practice, not an official TOEIC score or a prediction of your score.</p></header>
+<header class="hero" id="hero"><p class="eyebrow">Post-lesson practice · Listening &amp; Reading</p><h1>TOEIC 700 mini-check</h1><p class="hero-meta">15 original questions · about 12 minutes</p><p class="hero-note">This is unofficial practice, not an official TOEIC score or a prediction of your score.</p></header>
 <section class="section card" id="intro" aria-labelledby="instructions"><h2 id="instructions">Before you start</h2><p>Use headphones if you can. Try each clip once before answering. Transcripts are available if you need them. The timer is a guide; you can finish after 12 minutes.</p><p>No account needed. The page does not upload your answers or collect contact details.</p><button class="primary" id="start">Start mini-check</button></section>
 <div id="attempt" hidden>
-<div class="toolbar"><span id="progress">0 / 15 answered</span><span id="timer">Elapsed: 0:00</span></div>
-<form id="test"><section class="section" id="listen"><h2>Listening · 7 questions</h2></section><section class="section" id="reading"><h2>Reading · 8 questions</h2></section><p id="grade-note" aria-live="polite"></p><button class="primary" type="submit">Check my answers</button></form>
+<div class="toolbar">
+<span id="progress">0 / 15 answered</span><span id="timer">0:00 elapsed</span>
+<progress id="completion" value="0" max="15" aria-label="Questions answered"></progress>
+<span id="timer-target" class="timer-target" hidden>12-minute target reached</span>
+</div>
+<form id="test">
+<div class="panel-head"><p class="tag" id="stage"></p><h2 id="step-title" tabindex="-1"></h2></div>
+<div id="steps"></div>
+<p id="grade-note" tabindex="-1" aria-live="polite"></p>
+<div class="nav-grid"><button type="button" id="back">Back</button><button class="primary" type="button" id="forward">Next</button><button class="primary" type="submit" id="check" hidden>Check my answers</button></div>
+</form>
 </div>
 <section class="section card" id="result" tabindex="-1" aria-labelledby="result-title" hidden><h2 id="result-title">Your results</h2><p id="scores"></p><p id="next"></p><details><summary>Review answers and explanations</summary><ol id="review" class="answers"></ol></details>
 <div class="section"><h3>Optional writing for your teacher</h3><p>A client received the wrong item. Write three or four sentences: apologise, say when the correct item will arrive, and ask when a courier can collect the wrong item. Use invented details only.</p><label for="writing">Your reply (optional)</label><textarea id="writing" rows="4" maxlength="1800"></textarea></div>
-<div class="section"><h3>Share privately with your teacher</h3><p>Copy or download your summary and send it through the channel your teacher gave you. The page does not send it for you. If you add writing above, it will be included.</p><label for="report">Preview of what you’ll share</label><textarea id="report" rows="8" readonly></textarea><button type="button" id="copy">Copy results</button><button type="button" id="download">Download results</button><p id="share-note" aria-live="polite"></p></div>
+<div class="section"><h3>Share privately with your teacher</h3><p>Copy or download your summary and send it through the channel your teacher gave you. The page does not send it for you. If you add writing above, it will be included.</p><label for="report">Preview of what you’ll share</label><textarea id="report" rows="8" readonly></textarea><div class="share-actions"><button type="button" id="copy">Copy results</button><button type="button" id="download">Download results</button></div><p id="share-note" aria-live="polite"></p></div>
 <button type="button" id="restart">Try again</button></section>
 <footer>Independent practice material. Not affiliated with or endorsed by ETS. Questions, passages and audio scripts are original; listening clips use AI narration.</footer>
 </main>
@@ -36,17 +55,61 @@ function addAudio(x,i,host){
  const d=make('details');d.append(make('summary','Transcript (optional)'),make('p',x.t+(x.p==='2'?' '+x.a.map((a,n)=>letter(n)+'. '+a).join(' '):'')));d.addEventListener('toggle',()=>{if(d.open&&!last)helped=true});host.append(d);
 }
 const form=$('test');
+const pages=[];
+let pageIndex=0;
 Q.forEach((x,i)=>{
- const host=i<7?$('listen'):$('reading');
- if((x.p==='3'||x.p==='4')&&x.t){const group=make('div',null,'card');group.append(make('h3',x.p==='3'?'Conversation: questions 4–5':'Announcement: questions 6–7'));addAudio(x,i,group);host.append(group);}
- if(PASSAGES[x.g]&&Q[i-1]?.g!==x.g){const box=make('div',null,'card');box.append(make('h3',PASSAGES[x.g].name),make('pre',PASSAGES[x.g].text));host.append(box);}
- const f=make('fieldset');f.append(make('legend',(i+1)+'. '+(x.s||'Listen and choose the best response.')+' · Part '+x.p));
+ let page=x.g&&pages.at(-1)?.key===x.g?pages.at(-1):null;
+ if(!page){
+   const host=make('section',null,'step');host.hidden=true;
+   page={key:x.g||'q'+i,host,start:i,end:i,part:x.p};
+   pages.push(page);$('steps').append(host);
+   if((x.p==='3'||x.p==='4')&&x.t){
+     const group=make('div',null,'card media-card');
+     group.append(make('h3',x.p==='3'?'Listen to the conversation':'Listen to the announcement'));
+     addAudio(x,i,group);host.append(group);
+   }
+   if(PASSAGES[x.g]){
+     const p=PASSAGES[x.g],box=make('div',null,'card media-card');
+     box.append(make('h3',p.name),make('pre',p.text,'passage'));host.append(box);
+   }
+ }
+ page.end=i;
+ const f=make('div',null,'card question'),title=make('h3',(i+1)+'. '+(x.s||'Choose the best response.'),'question-title');
+ title.id='question-'+(i+1);f.setAttribute('role','group');f.setAttribute('aria-labelledby',title.id);f.append(title);
  if(x.p==='2')addAudio(x,i,f);
- x.a.forEach((a,j)=>{const l=make('label',null,'choice'), input=make('input');input.type='radio';input.name='q'+i;input.value=j;l.append(input,make('span',letter(j)+(x.p==='2'?'':'. '+a)));f.append(l)});host.append(f);
+ const choices=make('div',null,'question-list');
+ x.a.forEach((a,j)=>{
+   const l=make('label',null,'choice'), input=make('input'), span=make('span');
+   input.type='radio';input.name='q'+i;input.value=j;
+   span.append(make('strong',letter(j)+(x.p==='2'?'':'.')));
+   if(x.p!=='2')span.append(document.createTextNode(a));
+   l.append(input,span);choices.append(l);
+ });
+ f.append(choices);page.host.append(f);
 });
-function setTimer(){const seconds=Math.max(0,Math.floor((Date.now()-start)/1000));$('timer').textContent='Elapsed: '+time(seconds)+(seconds>=720?' · 12-minute target reached':'');}
-$('start').onclick=()=>{start=Date.now();last=null;helped=false;skipped=false;$('intro').hidden=true;$('attempt').hidden=false;setTimer();interval=setInterval(setTimer,1000);$('listen').querySelector('h2').setAttribute('tabindex','-1');$('listen').querySelector('h2').focus();};
-form.onchange=()=>{const count=form.querySelectorAll('input:checked').length;$('progress').textContent=count+' / 15 answered';$('grade-note').textContent='';skipped=false};
+function showPage(n,moveFocus=true){
+ document.querySelectorAll('audio').forEach(a=>a.pause());
+ pageIndex=n;const p=pages[n];
+ pages.forEach((q,i)=>{q.host.hidden=i!==n});
+ $('stage').textContent=(p.start<7?'Listening':'Reading')+' · Part '+p.part;
+ $('step-title').textContent=p.start===p.end?'Question '+(p.start+1):'Questions '+(p.start+1)+'–'+(p.end+1);
+ const final=n===pages.length-1;
+ $('back').disabled=n===0;$('forward').hidden=final;$('check').hidden=!final;
+ skipped=false;$('grade-note').textContent='';
+ if(moveFocus){window.scrollTo(0,0);$('step-title').focus({preventScroll:true});}
+}
+function setTimer(){
+ const seconds=Math.max(0,Math.floor((Date.now()-start)/1000));
+ $('timer').textContent=time(seconds)+' elapsed';$('timer-target').hidden=seconds<720;
+}
+$('start').onclick=()=>{
+ start=Date.now();last=null;helped=false;skipped=false;$('hero').hidden=true;$('intro').hidden=true;$('attempt').hidden=false;
+ setTimer();interval=setInterval(setTimer,1000);showPage(0);
+};
+$('back').onclick=()=>{if(pageIndex>0)showPage(pageIndex-1)};
+$('forward').onclick=()=>{if(pageIndex<pages.length-1)showPage(pageIndex+1)};
+function updateProgress(){const count=form.querySelectorAll('input:checked').length;$('progress').textContent=count+' / 15 answered';$('completion').value=count;}
+form.onchange=()=>{updateProgress();$('grade-note').textContent='';skipped=false};
 const noteByPart={2:'indirect answers',3:'details and next actions in conversations',4:'changes and instructions in announcements',5:'word forms and workplace vocabulary',6:'how sentences connect',7:'finding details across messages'};
 function summary(){
  if(!last)return;
@@ -55,8 +118,9 @@ function summary(){
 }
 form.onsubmit=e=>{
  e.preventDefault();
+ if(pageIndex!==pages.length-1)return;
  const data=new FormData(form), unanswered=Q.filter((_,i)=>!data.has('q'+i)).length;
- if(unanswered&&!skipped){skipped=true;$('grade-note').textContent=unanswered+' unanswered. Answer them now, or select Check my answers again to score them as blank.';return;}
+ if(unanswered&&!skipped){skipped=true;$('grade-note').textContent=unanswered+' unanswered. Answer them now, or select Check my answers again to score them as blank.';$('grade-note').focus();return;}
  document.querySelectorAll('audio').forEach(a=>a.pause());clearInterval(interval);
  const s={l:0,r:0,seconds:Math.max(0,Math.floor((Date.now()-start)/1000)),assisted:helped,parts:{},missed:[]};
  const seen=$('review');seen.replaceChildren();
@@ -68,10 +132,10 @@ form.onsubmit=e=>{
  const priorities=Object.keys(s.parts).filter(p=>s.parts[p][0]<s.parts[p][1]).sort((a,b)=>s.parts[a][0]/s.parts[a][1]-s.parts[b][0]/s.parts[b][1]).slice(0,2).map(p=>noteByPart[p]);
  last=s;$('scores').textContent=(s.l+s.r)+'/15 correct · Listening '+s.l+'/7 · Reading '+s.r+'/8 · '+time(s.seconds)+(s.assisted?' · Transcript support used':'');
  $('next').textContent=priorities.length?'Review first: '+priorities.join('; ')+'.':'Good work. Try a longer timed set next.';
- $('attempt').hidden=true;$('result').hidden=false;summary();$('result').focus();
+ $('attempt').hidden=true;$('result').hidden=false;summary();window.scrollTo(0,0);$('result').focus({preventScroll:true});
 };
 $('writing').oninput=summary;
 $('copy').onclick=async()=>{summary();try{await navigator.clipboard.writeText($('report').value);$('share-note').textContent='Copied. Paste it into a private message to your teacher.';}catch{$('report').focus();$('report').select();$('share-note').textContent='Select and copy the text above, or download it instead.';}};
 $('download').onclick=()=>{summary();const url=URL.createObjectURL(new Blob([$('report').value],{type:'text/plain;charset=utf-8'}));const a=make('a');a.href=url;a.download='toeic-mini-check-results.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('share-note').textContent='Result file prepared. It has not been sent.';};
-$('restart').onclick=()=>{clearInterval(interval);form.reset();last=null;helped=false;skipped=false;document.querySelectorAll('details').forEach(d=>d.open=false);document.querySelectorAll('audio').forEach(a=>a.currentTime=0);$('progress').textContent='0 / 15 answered';$('grade-note').textContent='';$('writing').value='';$('report').value='';$('share-note').textContent='';$('result').hidden=true;$('intro').hidden=false;$('start').focus();};
+$('restart').onclick=()=>{clearInterval(interval);form.reset();last=null;helped=false;skipped=false;document.querySelectorAll('details').forEach(d=>d.open=false);document.querySelectorAll('audio').forEach(a=>a.currentTime=0);updateProgress();$('grade-note').textContent='';$('writing').value='';$('report').value='';$('share-note').textContent='';$('result').hidden=true;$('hero').hidden=false;$('intro').hidden=false;window.scrollTo(0,0);$('start').focus({preventScroll:true});};
 </script></html>
