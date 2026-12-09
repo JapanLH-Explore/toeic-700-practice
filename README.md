@@ -1,9 +1,9 @@
 # TOEIC 700 mini-check
 
-An independent 15-question follow-up practice check, not a placement test or a TOEIC score conversion. It takes about 12 minutes and does not require an account.
+An independent 18-question follow-up practice check, not a placement test or a TOEIC score conversion. It takes about 15 minutes and does not require an account.
 
 - **Listening:** seven questions across Parts 2–4, with five built-in audio clips and optional transcripts.
-- **Reading:** eight questions across Parts 5–7, with a timed attempt, answer explanations and review priorities.
+- **Reading:** eleven questions across Parts 5–7, including a linked-document exercise, with a timer and answer explanations.
 - **Writing:** an optional short workplace reply for teacher feedback.
 
 ## Open the practice check
